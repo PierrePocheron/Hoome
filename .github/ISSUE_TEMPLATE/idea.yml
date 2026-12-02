@@ -1,0 +1,26 @@
+name: Feature idea / Proposer une idée
+description: Suggest a new feature or an improvement. / Une nouvelle fonction ou une amélioration.
+labels: [idea]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Every idea is read. English or French, as you prefer. Please check the existing issues first, and add a 👍 to an idea you share.
+        Chaque idée est lue. En anglais ou en français. Regardez d'abord les issues existantes, et ajoutez un 👍 à une idée que vous partagez.
+  - type: textarea
+    id: need
+    attributes:
+      label: What would you like to do? / Que voudriez-vous faire ?
+      description: The need behind the idea, in a few words. / Le besoin derrière l'idée, en quelques mots.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea / Votre idée
+      description: How you imagine it in Hoome. / Comment vous l'imaginez dans Hoome.
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else? / Autre chose ?
+      description: Examples, screenshots, other extensions that do it well. / Exemples, captures, autres extensions qui le font bien.

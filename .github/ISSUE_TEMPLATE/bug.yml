@@ -1,0 +1,61 @@
+name: Bug report / Signaler un bug
+description: Something does not work as expected. / Quelque chose ne marche pas comme prévu.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to report a bug. English or French, as you prefer.
+        Merci de prendre le temps de signaler un bug. En anglais ou en français, comme vous préférez.
+
+        Please do not paste personal data (email, passwords, private links).
+        Merci de ne coller aucune donnée personnelle (adresse, mot de passe, lien privé).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / Que s'est-il passé ?
+      description: What you did, what you expected, and what happened instead. / Ce que vous avez fait, ce que vous attendiez, et ce qui s'est passé.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Comment le reproduire
+      placeholder: |
+        1. Open a new tab
+        2. Click on...
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser / Navigateur
+      options:
+        - Chrome
+        - Firefox
+        - Edge
+        - Brave
+        - Other / Autre
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Hoome version / Version de Hoome
+      description: Settings, at the bottom of the panel. / Dans les réglages, en bas du panneau.
+      placeholder: "1.21.0"
+  - type: input
+    id: os
+    attributes:
+      label: Operating system / Système
+      placeholder: Windows 11, macOS 15, Ubuntu 24.04...
+  - type: dropdown
+    id: plan
+    attributes:
+      label: Version used / Version utilisée
+      options:
+        - Free / Gratuite
+        - Premium
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots / Captures
+      description: Drag and drop images here. / Glissez vos images ici.

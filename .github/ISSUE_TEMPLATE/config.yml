@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and ideas to discuss / Questions et discussions
+    url: https://github.com/PierrePocheron/Hoome/discussions
+    about: Ask a question or share your setup. / Posez une question ou montrez votre page.
+  - name: Private message / Message privé
+    url: mailto:contact@hoome.dev
+    about: Account, payment or anything private. / Compte, paiement ou tout sujet privé.
+  - name: Website / Site
+    url: https://hoome.dev/
+    about: Features, pricing and privacy policy. / Fonctions, prix et politique de confidentialité.

@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://hoome.dev/en/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/hoome-horizontal-blanc.svg">
-      <img src="assets/hoome-horizontal-encre.svg" alt="Hoome" width="280">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/hoome-horizontal-sombre.svg">
+      <img src="assets/hoome-horizontal.svg" alt="Hoome" width="280">
     </picture>
   </a>
 </p>

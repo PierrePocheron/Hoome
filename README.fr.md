@@ -16,10 +16,10 @@
 </p>
 
 <p align="center">
-  <a href="https://chromewebstore.google.com/detail/hoome-nouvel-onglet-page/fhidffngmbfjbkojchaflhkpkccehill"><b>Chrome Web Store</b></a> ·
-  <a href="https://addons.mozilla.org/fr/firefox/addon/hoome/"><b>Modules Firefox</b></a> ·
-  <a href="https://microsoftedge.microsoft.com/addons/detail/hoome-nouvel-onglet-p/coecimclnlieoibbjhdhdffohgcmmgjo"><b>Modules Edge</b></a> ·
-  <a href="https://hoome.dev/fr/"><b>hoome.dev</b></a>
+  <a href="https://chromewebstore.google.com/detail/hoome-nouvel-onglet-page/fhidffngmbfjbkojchaflhkpkccehill"><img src="assets/navigateurs/chrome.svg" width="20" height="20" alt=""> <b>Chrome Web Store</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://addons.mozilla.org/fr/firefox/addon/hoome/"><img src="assets/navigateurs/firefox.svg" width="20" height="20" alt=""> <b>Modules Firefox</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://microsoftedge.microsoft.com/addons/detail/hoome-nouvel-onglet-p/coecimclnlieoibbjhdhdffohgcmmgjo"><img src="assets/navigateurs/edge.svg" width="20" height="20" alt=""> <b>Modules Edge</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://hoome.dev/fr/"><img src="assets/hoome-icone.svg" width="20" height="20" alt=""> <b>hoome.dev</b></a>
 </p>
 
 <p align="center">

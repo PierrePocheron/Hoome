@@ -5,8 +5,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Every idea is read. English or French, as you prefer. Please check the existing issues first, and add a 👍 to an idea you share.
-        Chaque idée est lue. En anglais ou en français. Regardez d'abord les issues existantes, et ajoutez un 👍 à une idée que vous partagez.
+        Every idea is read. Write in the language you prefer. Please check the existing issues first, and add a 👍 to an idea you share.
+        Chaque idée est lue, dans la langue que vous préférez. Regardez d'abord les issues existantes, et ajoutez un 👍 à une idée que vous partagez.
   - type: textarea
     id: need
     attributes:

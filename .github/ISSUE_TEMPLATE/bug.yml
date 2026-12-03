@@ -5,8 +5,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you for taking the time to report a bug. English or French, as you prefer.
-        Merci de prendre le temps de signaler un bug. En anglais ou en français, comme vous préférez.
+        Thank you for taking the time to report a bug. Write in the language you prefer.
+        Merci de prendre le temps de signaler un bug. Écrivez dans la langue que vous préférez.
 
         Please do not paste personal data (email, passwords, private links).
         Merci de ne coller aucune donnée personnelle (adresse, mot de passe, lien privé).

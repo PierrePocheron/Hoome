@@ -120,5 +120,5 @@ estrella en esta página también.
 
 ## Licencia
 
-Los textos y las imágenes de este repositorio están bajo la licencia [Creative Commons BY-ND 4.0](LICENSE).
+Los textos y las imágenes de este repositorio están bajo la licencia [Creative Commons BY 4.0](LICENSE).
 El nombre Hoome y su logotipo no están incluidos.

@@ -115,5 +115,5 @@ or [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/hoome/) help
 
 ## License
 
-The texts and images of this repository are under the [Creative Commons BY-ND 4.0](LICENSE) license.
+The texts and images of this repository are under the [Creative Commons BY 4.0](LICENSE) license.
 The name Hoome and its logo are not covered by this license.

@@ -123,5 +123,5 @@ cette page aussi.
 
 ## Licence
 
-Les textes et les images de ce dépôt sont sous licence [Creative Commons BY-ND 4.0](LICENSE). Le nom
+Les textes et les images de ce dépôt sont sous licence [Creative Commons BY 4.0](LICENSE). Le nom
 Hoome et son logo n'en font pas partie.

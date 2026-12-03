@@ -121,5 +121,5 @@ dieser Seite ebenso.
 
 ## Lizenz
 
-Die Texte und Bilder dieses Repositorys stehen unter der Lizenz [Creative Commons BY-ND 4.0](LICENSE).
+Die Texte und Bilder dieses Repositorys stehen unter der Lizenz [Creative Commons BY 4.0](LICENSE).
 Der Name Hoome und sein Logo fallen nicht darunter.

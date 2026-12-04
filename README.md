@@ -63,7 +63,7 @@ It works in Google Chrome, Mozilla Firefox, Microsoft Edge and Brave. The interf
 More than one hundred and thirty backgrounds, drawn live by your computer.
 
 <p align="center">
-  <img src="assets/backgrounds.webp" alt="Four Hoome animated backgrounds: Sapphire nebula, Aurora, Gold chrome and Garnet velvet" width="800">
+  <img src="assets/backgrounds.webp" alt="Hoome new tab page with folders, search and Dock over four animated backgrounds: Sapphire nebula, Aurora, Gold chrome and Garnet velvet" width="800">
 </p>
 
 ## Hoome Premium

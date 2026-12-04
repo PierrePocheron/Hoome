@@ -67,7 +67,7 @@ Hoome läuft in Google Chrome, Mozilla Firefox, Microsoft Edge und Brave. Die Ob
 Mehr als einhundertdreißig Hintergründe, live von Ihrem Computer gezeichnet.
 
 <p align="center">
-  <img src="assets/backgrounds.webp" alt="Vier animierte Hintergründe von Hoome: Saphirnebel, Polarlicht, Goldchrom und Granatroter Samt" width="800">
+  <img src="assets/backgrounds.webp" alt="Der neue Tab von Hoome mit Ordnern, Suche und Dock auf vier animierten Hintergründen: Saphirnebel, Polarlicht, Goldchrom und Granatroter Samt" width="800">
 </p>
 
 ## Hoome Premium

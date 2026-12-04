@@ -69,7 +69,7 @@ Il fonctionne dans Google Chrome, Mozilla Firefox, Microsoft Edge et Brave. L'in
 Plus de cent trente fonds, dessinés en direct par votre ordinateur.
 
 <p align="center">
-  <img src="assets/backgrounds.webp" alt="Quatre fonds animés de Hoome : Nébuleuse saphir, Aurore, Chrome or et Velours grenat" width="800">
+  <img src="assets/backgrounds.webp" alt="Le nouvel onglet Hoome, dossiers, recherche et Dock, sur quatre fonds animés : Nébuleuse saphir, Aurore, Chrome or et Velours grenat" width="800">
 </p>
 
 ## Hoome Premium

@@ -66,7 +66,7 @@ Funciona no Google Chrome, Mozilla Firefox, Microsoft Edge e Brave. A interface 
 Mais de cento e trinta planos de fundo, desenhados ao vivo pelo seu computador.
 
 <p align="center">
-  <img src="assets/backgrounds.webp" alt="Quatro planos de fundo animados do Hoome: Nebulosa safira, Aurora, Cromo ouro e Veludo grená" width="800">
+  <img src="assets/backgrounds.webp" alt="A nova aba do Hoome, com pastas, busca e Dock, sobre quatro planos de fundo animados: Nebulosa safira, Aurora, Cromo ouro e Veludo grená" width="800">
 </p>
 
 ## Hoome Premium

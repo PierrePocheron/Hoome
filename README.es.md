@@ -66,7 +66,7 @@ Funciona en Google Chrome, Mozilla Firefox, Microsoft Edge y Brave. La interfaz 
 Más de ciento treinta fondos, dibujados en directo por su ordenador.
 
 <p align="center">
-  <img src="assets/backgrounds.webp" alt="Cuatro fondos animados de Hoome: Nebulosa zafiro, Aurora, Cromo oro y Terciopelo granate" width="800">
+  <img src="assets/backgrounds.webp" alt="La nueva pestaña de Hoome, con carpetas, búsqueda y Dock, sobre cuatro fondos animados: Nebulosa zafiro, Aurora, Cromo oro y Terciopelo granate" width="800">
 </p>
 
 ## Hoome Premium

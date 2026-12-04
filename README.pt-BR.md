@@ -1,9 +1,8 @@
 <p align="center">
-  <a href="https://hoome.dev/pt/">
-    <img src="assets/hoome-horizontal.svg#gh-light-mode-only" alt="Hoome" width="280">
-    <img src="assets/hoome-horizontal-sombre.svg#gh-dark-mode-only" alt="Hoome" width="280">
-  </a>
+  <a href="https://hoome.dev/pt/"><img src="assets/hoome-icone.svg" alt="" width="88"></a>
 </p>
+
+<h1 align="center">Hoome</h1>
 
 <h3 align="center">Cada nova aba vira a sua página inicial.</h3>
 
@@ -13,15 +12,14 @@
 </p>
 
 <p align="center">
-  <a href="https://chromewebstore.google.com/detail/hoome-nouvel-onglet-page/fhidffngmbfjbkojchaflhkpkccehill"><img src="assets/navigateurs/chrome.svg" width="20" height="20" alt=""> <b>Chrome Web Store</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://addons.mozilla.org/pt-BR/firefox/addon/hoome/"><img src="assets/navigateurs/firefox.svg" width="20" height="20" alt=""> <b>Extensões do Firefox</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://microsoftedge.microsoft.com/addons/detail/hoome-nouvel-onglet-p/coecimclnlieoibbjhdhdffohgcmmgjo"><img src="assets/navigateurs/edge.svg" width="20" height="20" alt=""> <b>Extensões do Edge</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://hoome.dev/pt/"><img src="assets/hoome-icone.svg" width="20" height="20" alt=""> <b>hoome.dev</b></a>
+  <a href="https://chromewebstore.google.com/detail/hoome-nouvel-onglet-page/fhidffngmbfjbkojchaflhkpkccehill"><img src="assets/navigateurs/chrome.svg" width="20" height="20" alt=""></a>&nbsp;<a href="https://chromewebstore.google.com/detail/hoome-nouvel-onglet-page/fhidffngmbfjbkojchaflhkpkccehill"><b>Chrome Web Store</b></a>&emsp;&emsp;
+  <a href="https://addons.mozilla.org/pt-BR/firefox/addon/hoome/"><img src="assets/navigateurs/firefox.svg" width="20" height="20" alt=""></a>&nbsp;<a href="https://addons.mozilla.org/pt-BR/firefox/addon/hoome/"><b>Extensões do Firefox</b></a>&emsp;&emsp;
+  <a href="https://microsoftedge.microsoft.com/addons/detail/hoome-nouvel-onglet-p/coecimclnlieoibbjhdhdffohgcmmgjo"><img src="assets/navigateurs/edge.svg" width="20" height="20" alt=""></a>&nbsp;<a href="https://microsoftedge.microsoft.com/addons/detail/hoome-nouvel-onglet-p/coecimclnlieoibbjhdhdffohgcmmgjo"><b>Extensões do Edge</b></a>&emsp;&emsp;
+  <a href="https://hoome.dev/pt/"><img src="assets/hoome-icone.svg" width="20" height="20" alt=""></a>&nbsp;<a href="https://hoome.dev/pt/"><b>hoome.dev</b></a>
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> ·
-  <a href="README.es.md">Español</a> · <b>Português</b>
+  <a href="README.md">English</a>&emsp;<a href="README.fr.md">Français</a>&emsp;<a href="README.de.md">Deutsch</a>&emsp;<a href="README.es.md">Español</a>&emsp;<b>Português</b>
 </p>
 
 <p align="center">

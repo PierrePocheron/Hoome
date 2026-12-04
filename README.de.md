@@ -19,6 +19,12 @@
 </p>
 
 <p align="center">
+  <a href="https://chromewebstore.google.com/detail/hoome-nouvel-onglet-page/fhidffngmbfjbkojchaflhkpkccehill"><img src="https://img.shields.io/chrome-web-store/users/fhidffngmbfjbkojchaflhkpkccehill?logo=googlechrome&logoColor=white&label=Chrome%20users&color=2563c9" alt="Chrome Web Store users"></a>
+  <a href="https://chromewebstore.google.com/detail/hoome-nouvel-onglet-page/fhidffngmbfjbkojchaflhkpkccehill/reviews"><img src="https://img.shields.io/chrome-web-store/rating/fhidffngmbfjbkojchaflhkpkccehill?logo=googlechrome&logoColor=white&label=Chrome%20rating&color=2563c9" alt="Chrome Web Store rating"></a>
+  <a href="https://addons.mozilla.org/de/firefox/addon/hoome/"><img src="https://img.shields.io/amo/rating/hoome?logo=firefoxbrowser&logoColor=white&label=Firefox%20rating&color=2563c9" alt="Firefox Add-ons rating"></a>
+</p>
+
+<p align="center">
   <a href="README.md">English</a>&emsp;<a href="README.fr.md">Français</a>&emsp;<b>Deutsch</b>&emsp;<a href="README.es.md">Español</a>&emsp;<a href="README.pt-BR.md">Português</a>
 </p>
 

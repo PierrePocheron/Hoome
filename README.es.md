@@ -1,4 +1,10 @@
 <p align="center">
+  <a href="https://chromewebstore.google.com/detail/hoome-nouvel-onglet-page/fhidffngmbfjbkojchaflhkpkccehill"><img src="https://img.shields.io/chrome-web-store/users/fhidffngmbfjbkojchaflhkpkccehill?logo=googlechrome&logoColor=white&label=Chrome%20users&color=2563c9" alt="Chrome Web Store users"></a>
+  <a href="https://chromewebstore.google.com/detail/hoome-nouvel-onglet-page/fhidffngmbfjbkojchaflhkpkccehill/reviews"><img src="https://img.shields.io/chrome-web-store/rating/fhidffngmbfjbkojchaflhkpkccehill?logo=googlechrome&logoColor=white&label=Chrome%20rating&color=2563c9" alt="Chrome Web Store rating"></a>
+  <a href="https://addons.mozilla.org/es-ES/firefox/addon/hoome/"><img src="https://img.shields.io/amo/rating/hoome?logo=firefoxbrowser&logoColor=white&label=Firefox%20rating&color=2563c9" alt="Firefox Add-ons rating"></a>
+</p>
+
+<p align="center">
   <a href="https://hoome.dev/es/"><img src="assets/hoome-icone.svg" alt="" width="88"></a>
 </p>
 
@@ -16,12 +22,6 @@
   <a href="https://addons.mozilla.org/es-ES/firefox/addon/hoome/"><img src="assets/navigateurs/firefox.svg" width="20" height="20" alt=""></a>&nbsp;<a href="https://addons.mozilla.org/es-ES/firefox/addon/hoome/"><b>Complementos de Firefox</b></a>&emsp;&emsp;
   <a href="https://microsoftedge.microsoft.com/addons/detail/hoome-nouvel-onglet-p/coecimclnlieoibbjhdhdffohgcmmgjo"><img src="assets/navigateurs/edge.svg" width="20" height="20" alt=""></a>&nbsp;<a href="https://microsoftedge.microsoft.com/addons/detail/hoome-nouvel-onglet-p/coecimclnlieoibbjhdhdffohgcmmgjo"><b>Complementos de Edge</b></a>&emsp;&emsp;
   <a href="https://hoome.dev/es/"><img src="assets/hoome-icone.svg" width="20" height="20" alt=""></a>&nbsp;<a href="https://hoome.dev/es/"><b>hoome.dev</b></a>
-</p>
-
-<p align="center">
-  <a href="https://chromewebstore.google.com/detail/hoome-nouvel-onglet-page/fhidffngmbfjbkojchaflhkpkccehill"><img src="https://img.shields.io/chrome-web-store/users/fhidffngmbfjbkojchaflhkpkccehill?logo=googlechrome&logoColor=white&label=Chrome%20users&color=2563c9" alt="Chrome Web Store users"></a>
-  <a href="https://chromewebstore.google.com/detail/hoome-nouvel-onglet-page/fhidffngmbfjbkojchaflhkpkccehill/reviews"><img src="https://img.shields.io/chrome-web-store/rating/fhidffngmbfjbkojchaflhkpkccehill?logo=googlechrome&logoColor=white&label=Chrome%20rating&color=2563c9" alt="Chrome Web Store rating"></a>
-  <a href="https://addons.mozilla.org/es-ES/firefox/addon/hoome/"><img src="https://img.shields.io/amo/rating/hoome?logo=firefoxbrowser&logoColor=white&label=Firefox%20rating&color=2563c9" alt="Firefox Add-ons rating"></a>
 </p>
 
 <p align="center">
